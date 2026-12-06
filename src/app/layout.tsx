@@ -13,7 +13,6 @@ export const metadata: Metadata = {
   title: { default: "LittleVoices — Small voices. Big feelings.", template: "%s · LittleVoices" },
   description:
     "LittleVoices helps children share their feelings, discomfort and comfort needs during medical visits using pictures and simple words. A communication aid — not a diagnostic tool.",
-  icons: { icon: "/favicon.svg" },
 };
 
 export const viewport: Viewport = { themeColor: "#30432B" };
